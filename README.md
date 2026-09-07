@@ -1,69 +1,64 @@
 # 🪐 System Log: Resinder | Cosmic Nomad 
 
-<p align="center">
-  <img src="https://glitch.me" alt="Cosmic Radar Tracker" />
-  <br>
-  <sub>📡 <i>Radar Status: Scanning for interstellar anomalies...</i></sub>
-</p>
-
-```xml
-
-  A seasoned DevOps & DevSecOps Engineer traveling through the digital space.
-  Automating software pipelines and fortifying cloud-native systems against 
-  cyber threats across Sector Sol-3.
-
+```text
+A seasoned DevOps & DevSecOps Engineer traveling through the digital space.
+Automating software pipelines and fortifying cloud-native systems against 
+cyber threats across Sector Sol-3.
 ```
 
-<p align="center">
-  <img src="https://vercel.app" width="49%" />
-  <img src="https://vercel.app" width="49%" />
-</p>
+## 🛰️ [ System Environment & Orbit Status ] ───────────────────
 
-## 🛰️ [ Orbit Status ] ──────────────────────────────────────────
-
-- 🔭 **Current Coordinates:** Processing secure data from `Sol-3`.
-- 🌱 **Learning Modules:** Delving deeper into Kubernetes and Docker to optimize cloud-native environments.
-- 👯 **Galactic Alliances:** Open to collaborating on CI/CD, Infrastructure as Code (IaC), and cybersecurity projects.
-- 💬 **Interests:** GitLab, Jenkins, Docker, Kubernetes, and the exciting blend of AI in DevOps.
+```yaml
+🛰️ NETWORK_STATUS : CONNECTED
+🔭 COORDINATES    : Sol-3 / Orion Arm / Milky Way
+🌱 CURRENT_MODULE : Optimizing Kubernetes & cloud-native Docker environments
+👯 ALLIANCES      : Open to CI/CD, IaC, and DevSecOps collaboration
+💬 INTERESTS      : GitLab, Jenkins, Kubernetes, and AI-driven DevOps
+```
 
 ---
 
 ## 🛠️ [ Tech Arsenal & Core Systems ] ───────────────────────────
 
-### 🌌 DevOps & Cloud Infrastructure
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+<details open>
+<summary><b>🌌 DevOps & Cloud Infrastructure</b></summary>
+<br>
 
-### 🛡️ Cyber Security & Hardening
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+| Technology | Deployment Status | Core Architecture |
+| :--- | :--- | :--- |
+| **GitLab • Jenkins** | 🟩 `ACTIVE` | CI/CD Automated Pipelines |
+| **Kubernetes • Helm** | 🟩 `ACTIVE` | Cloud-Native Orchestration |
+| **Docker • LXC** | 🟩 `ACTIVE` | Secure Containerization & Isolation |
+| **Ansible • AWS** | 🟩 `ACTIVE` | Infrastructure as Code (IaC) |
+| **Proxmox • VMware** | 🟩 `ACTIVE` | Bare-Metal & ESXi Virtualization |
 
-### ⚙️ Automation & Development
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+</details>
 
-### 📊 Data & Embedded Systems
-<p align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
+<details open>
+<summary><b>🛡️ Cyber Security & Hardening</b></summary>
+<br>
+
+| Domain | Protocol Status | Defensive Arsenal |
+| :--- | :--- | :--- |
+| **DevSecOps** | 🛡️ `ENFORCED` | Pipeline Security Gateways |
+| **Linux Hardening** | 🛡️ `ENFORCED` | OS Auditing & Access Control |
+| **Penetration Testing** | 🧪 `TESTING` | Burp Suite Web App Assessments |
+| **SIEM • Logs** | 📊 `LOGGING` | Syslog-NG & LDAP Authentication |
+
+</details>
+
+<details>
+<summary><b>⚙️ Automation & Data Systems (Expand to View)</b></summary>
+<br>
+
+| Type | Stack Elements | Target Environments |
+| :--- | :--- | :--- |
+| **Languages** | `Python` • `Node.js` • `Java` | Scripting, Automation & AI Tools |
+| **Databases** | `PostgreSQL` • `MongoDB` • `InfluxDB` | Metrics, Logging & Relational Data |
+| **QA / Testing** | `Selenium` • `Postman` • `Apache JMeter` | API Validation & Load Testing |
+| **Hardware / IoT** | `Raspberry Pi` • `Arduino` • `ESP8266` | Embedded Systems & Automation |
+
+</details>
 
 ---
 
@@ -71,20 +66,29 @@
 
 I thrive on designing and automating robust CI/CD pipelines and infrastructure as code deployments. My experience spans cloud-native environments, secure containerization, and implementing DevSecOps best practices. Let's collaborate to streamline your software delivery lifecycle and enhance system reliability.
 
+---
+
 ## 🌐 [ Secure Frequencies ] ────────────────────────────────────
 
-<p align="left">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn" />
-  </a>
-</p>
+```bash
+resinder@sol-3:~\$ ssh -T utkans@linkedin.com
+# Establishing secure connection to professional subspace...
+# Connection established! Tunnels open at:
+```
+👉 **[Linkedin](https://www.linkedin.com/in/utkans/)**
 
-> Even your pipeline is GREEN at [Srenity Online](https://srenity.online)! 🪐
+<br>
 
-<p align="center">
-  <img src="https://herokuapp.com" alt="Resinder's Streak Stats" />
-</p>
+> Even your pipeline is GREEN at **[Srenity Online](https://srenity.online)**! 🪐
 
-<p align="center">
-  <img src="https://giphy.com" width="380" />
-</p>
+<br>
+
+```bash
+resinder@sol-3:~\$ ./check_pipeline.sh
+
+[⚙️] Core Systems:  ====================================> [ OK ]
+[🛡️] Cyber Security: ====================================> [ SECURE ]
+[🚀] CI/CD Flow:    [██████████████████████████████████] 100% SUCCESS
+
+resinder@sol-3:~\$ _
+```
