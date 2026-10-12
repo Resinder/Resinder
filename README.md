@@ -1,4 +1,4 @@
-# 🪐 System Log: Resinder | Cosmic Mind Guardian
+# 🪐 System Log: Resinder
 
 ```text
 A seasoned DevOps & DevSecOps Engineer traveling through the digital space.
