@@ -73,7 +73,7 @@ I thrive on designing and automating robust CI/CD pipelines and infrastructure a
 ```bash
 resinder@sol-3:~\$ ssh -T utkans@linkedin.com
 # Establishing secure connection to professional subspace...
-# Connection established! Tunnels open at: 👉 **[Linkedin](https://www.linkedin.com/in/utkans/)**
+# Connection established! Tunnels open at: 👉 https://www.linkedin.com/in/utkans/
 
 ```
 👉 **[Linkedin](https://www.linkedin.com/in/utkans/)**
